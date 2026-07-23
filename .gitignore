@@ -1,0 +1,18 @@
+# Compiled Go binary
+/app
+app
+*.exe
+
+# Local env / secrets
+.env
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Docker/postgres volume artifacts (should never be committed)
+postgres_data/
